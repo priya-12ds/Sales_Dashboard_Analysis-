@@ -90,3 +90,19 @@ The objective of this project is to transform raw retail transactional data into
 
 **Project:** Sales Dashboard Analysis  
 **Tools:** Python | Pandas | NumPy | Matplotlib | Seaborn | Power BI
+
+
+## Dashboard Preview
+
+### Executive Overview
+![Executive_Overview](Images/Dashboard_overview/Executive_Overview.png)
+
+### Detailed Analysis
+![Detailed_Analysis](Images/Dashboard_overview/Detailed_Analysis.png)
+
+## EDA Visualizations
+
+The individual charts generated during exploratory data analysis are available here:
+
+[View EDA Charts](Images/Dahboard_detailed)
+
