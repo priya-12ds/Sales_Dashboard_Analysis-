@@ -95,10 +95,12 @@ The objective of this project is to transform raw retail transactional data into
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive_Overview](Images/Dashboard_overview/Executive_Overview.png)
+
+![Executive Overview](Images/Dashboard_overview/Executive_Overview.png)
 
 ### Detailed Analysis
-![Detailed_Analysis](Images/Dashboard_overview/Detailed_Analysis.png)
+
+![Detailed Analysis](Images/Dashboard_overview/Detailed_Analysis.png)
 
 ## EDA Visualizations
 
