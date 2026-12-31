@@ -104,5 +104,5 @@ The objective of this project is to transform raw retail transactional data into
 
 The individual charts generated during exploratory data analysis are available here:
 
-[View EDA Charts](Images/Dahboard_detailed)
+[View EDA Charts](Images/Dashboard_detailed)
 
